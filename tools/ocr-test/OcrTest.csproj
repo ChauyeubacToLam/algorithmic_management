@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Chỉ dùng Windows.Media.Ocr có sẵn trong Windows (qua Windows SDK projection của Microsoft), không gói bên thứ ba. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0-windows10.0.19041.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>OcrTest</AssemblyName>
+    <RootNamespace>OcrTest</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Dùng đúng regex của agent -->
+    <Compile Include="..\..\agent\Extract.cs" Link="Extract.cs" />
+  </ItemGroup>
+
+</Project>

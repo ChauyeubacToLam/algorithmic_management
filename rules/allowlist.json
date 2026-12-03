@@ -1,0 +1,37 @@
+{
+  "version": "2026-12-02.1",
+  "note": "Danh sách cho phép (mục 3.4). Đổi nội dung thì phải tăng version. Giai đoạn A: file này được nhúng vào VTQTActivity.exe lúc build.",
+
+  "browsers": ["msedge.exe", "chrome.exe"],
+
+  "work_apps": [
+    { "proc": "excel.exe",    "reading": true },
+    { "proc": "winword.exe",  "reading": true },
+    { "proc": "outlook.exe",  "reading": true },
+    { "proc": "olk.exe",      "reading": true },
+    { "proc": "acrobat.exe",  "reading": true },
+    { "proc": "acrord32.exe", "reading": true },
+    { "proc": "slack.exe",    "reading": false }
+  ],
+
+  "work_web": [
+    { "domain": "*.dynamics.com",        "reading": true },
+    { "domain": "*.sharepoint.com",      "reading": true },
+    { "domain": "outlook.office.com",    "reading": true },
+    { "domain": "outlook.office365.com", "reading": true },
+    { "domain": "*.customs.gov.vn",      "reading": true },
+    { "url_regex": "\\.pdf($|[?#])",     "reading": true }
+  ],
+
+  "vendor_domains": [],
+
+  "d365": {
+    "po_labels": ["Purchase order", "Đơn đặt hàng"],
+    "vendor_labels": ["Vendor account", "Vendor", "Tài khoản nhà cung cấp", "Nhà cung cấp"]
+  },
+
+  "watch_folders": [
+    { "label": "downloads", "path": "%USERPROFILE%\\Downloads" },
+    { "label": "onedrive_hoso", "path": "%OneDriveCommercial%\\<THU_MUC_HO_SO_MUA_HANG>" }
+  ]
+}
